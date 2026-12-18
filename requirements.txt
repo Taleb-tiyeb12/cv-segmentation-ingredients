@@ -1,0 +1,14 @@
+# Testé sur Google Colab (Python 3.10+, GPU T4 pour le Bloc 3)
+numpy
+pandas
+matplotlib
+tqdm
+opencv-python-headless
+scikit-image
+scikit-learn
+joblib
+datasets
+huggingface_hub
+torch
+transformers
+segmentation-models-pytorch

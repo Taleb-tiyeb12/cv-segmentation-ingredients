@@ -1,0 +1,20 @@
+# Données et caches (générés par 00_config_commun, trop lourds pour Git)
+cache/
+bloc2_cache/
+checkpoints/
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets et OS
+.env
+.DS_Store
